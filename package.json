@@ -1,0 +1,16 @@
+{
+  "name": "taskflow",
+  "version": "0.1.0",
+  "description": "CLI de gestión de tareas - proyecto por fases",
+  "type": "module",
+  "bin": {
+    "taskflow": "src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
