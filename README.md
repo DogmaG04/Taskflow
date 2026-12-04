@@ -1,6 +1,6 @@
 # taskflow
 
-CLI de gestión de tareas en Node.js, sin dependencias. Proyecto por fases: ver [ROADMAP.md](ROADMAP.md).
+CLI de gestión de tareas en Node.js, sin dependencias. Proyecto por fases: ver [docs/roadmap.md](docs/roadmap.md).
 
 ## Requisitos
 
@@ -28,4 +28,4 @@ npm test
 - `dev`: integración; aquí llegan los PR de las ramas de trabajo.
 - Ramas cortas desde `dev`: `fase/N-nombre` (fases del roadmap), `docs/...`, `fix/...`.
 
-Ver [ROADMAP.md](ROADMAP.md).
+Ver [docs/branches.md](docs/branches.md) y [docs/roadmap.md](docs/roadmap.md).
