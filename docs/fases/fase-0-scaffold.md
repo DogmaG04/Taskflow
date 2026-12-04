@@ -11,10 +11,11 @@
 - [x] Ramas `fase/1-nucleo` … `fase/5-config`
 - [x] Rulesets: `main` protegida, `dev` protegida
 - [x] Documentación por fases en `docs/`
+- [x] `Dockerfile` + `.dockerignore` (opcional, salida reproducible)
 
 ## Herramientas
 
-Node >= 18, npm, git, `node --test`, GitHub CLI (`gh`).
+Node >= 18, npm, git, `node --test`, GitHub CLI (`gh`), Docker (opcional).
 
 ## Criterios de cierre (DoD)
 

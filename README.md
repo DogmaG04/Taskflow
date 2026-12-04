@@ -22,6 +22,16 @@ Las tareas se guardan en `tasks.json` (variable `TASKFLOW_FILE` para cambiar la 
 npm test
 ```
 
+## Docker (opcional)
+
+```sh
+docker build -t taskflow .
+docker run --rm -v "$PWD:/work" -w /work taskflow add "Comprar leche"
+docker run --rm -v "$PWD:/work" -w /work taskflow list
+```
+
+`tasks.json` queda en el directorio montado; sin volumen se pierde al borrar el contenedor (`TASKFLOW_FILE=/work/tasks.json` equivalente).
+
 ## Ramas
 
 - `main`: producto estable; solo recibe releases desde `dev` (PR + tag `vX.Y.Z`).
