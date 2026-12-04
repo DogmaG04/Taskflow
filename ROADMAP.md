@@ -1,7 +1,7 @@
 # Roadmap por fases
 
-Una rama por fase (`fase/N-nombre` desde `main`), PR a `main`, merge con CI verde, tag `vX.Y.Z` por release.
-Commits convencionales (`feat:`, `fix:`, `docs:`, `chore:`...).
+Flujo: ramas cortas `fase/N-nombre` (o `docs/...`, `fix/...`) desde `dev` → PR a `dev` → release con PR `dev` → `main` + tag `vX.Y.Z`.
+`main` es el producto estable; no se trabaja directo en ella. Commits convencionales (`feat:`, `fix:`, `docs:`, `chore:`...).
 
 | Fase | Días | Rama | Objetivo |
 |------|------|------|----------|

@@ -24,4 +24,8 @@ npm test
 
 ## Ramas
 
-Trunk-based: ramas cortas `fase/N-nombre` desde `main`, PR a `main`, CI verde antes de mergear. Ver [ROADMAP.md](ROADMAP.md).
+- `main`: producto estable; solo recibe releases desde `dev` (PR + tag `vX.Y.Z`).
+- `dev`: integración; aquí llegan los PR de las ramas de trabajo.
+- Ramas cortas desde `dev`: `fase/N-nombre` (fases del roadmap), `docs/...`, `fix/...`.
+
+Ver [ROADMAP.md](ROADMAP.md).
